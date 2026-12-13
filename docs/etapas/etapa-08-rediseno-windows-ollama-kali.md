@@ -43,6 +43,5 @@ Ver [ADR-009](../decisiones/ADR-009-kali-sin-passthrough-de-igpu.md).
 ## RAM
 Windows 24 GB, Ollama 20 GB, TrueNAS 8 GB, contenedores ~6 GB y host ~3 GB. Con una sola VM grande activa, entra en los 48 GB físicos.
 
-## Capturas
 - 
 - 

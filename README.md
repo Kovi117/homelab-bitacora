@@ -28,7 +28,7 @@ La arquitectura completa está en [docs/02-arquitectura.md](docs/02-arquitectura
 docs/       La bitácora: cronología, etapas, incidentes, decisiones (ADR) y notas técnicas
 configs/    Configuraciones reales aplicadas (docker-compose, Caddyfile, UFW...)
 evidence/   Extractos de logs saneados que respaldan los diagnósticos
-assets/     (vacío en esta versión pública: las capturas quedaron fuera por privacidad)
+assets/     (no se incluye en esta versión pública)
 ```
 
 ## Cómo leer este repositorio
@@ -43,7 +43,6 @@ assets/     (vacío en esta versión pública: las capturas quedaron fuera por p
 | Lo que se aprendió | [docs/aprendizajes.md](docs/aprendizajes.md) |
 | Configuraciones reales aplicadas | [configs/](configs/) |
 | Logs que respaldan los diagnósticos | [evidence/](evidence/) |
-| Capturas de pantalla (con índice) |  |
 
 ## Los tres incidentes que definieron el proyecto
 
@@ -59,7 +58,7 @@ assets/     (vacío en esta versión pública: las capturas quedaron fuera por p
 
 ## Aviso
 
-Esta es una versión pública saneada de la bitácora: las capturas de pantalla no se incluyen (pueden contener IPs, usuarios, MACs o el entorno físico). En el texto, las IPs privadas y los hostnames reales fueron reemplazados por valores genéricos del laboratorio.
+Esta es una versión pública saneada de la bitácora: las IPs privadas y los hostnames reales fueron reemplazados por valores genéricos del laboratorio.
 
 ## Licencia
 

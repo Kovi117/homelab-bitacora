@@ -30,7 +30,6 @@ El caso de uso inicial incluía extraer videos pesados de una GoPro. Se concluy�
 ## Subida de ~200 GB
 Antes de borrar la VM Bazzite se planeó subir unos 200 GB de datos a Nextcloud arrastrándolos al navegador. Además, la carpeta personal de Bazzite se copió con `rsync` a otro equipo. **[Completar tú]** cuánto se subió finalmente y cómo se usa Nextcloud hoy.
 
-## Capturas
 - 
 - 
 - 

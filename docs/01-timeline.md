@@ -1,6 +1,6 @@
 # Cronología maestra
 
-Leyenda de certeza: **C** = confirmado por logs, capturas o configuración · **I** = inferido de una marca de tiempo · **A** = aproximado (sin evidencia directa).
+Leyenda de certeza: **C** = confirmado por logs o configuración · **I** = inferido de una marca de tiempo · **A** = aproximado (sin evidencia directa).
 Los logs se enlazan desde `evidence/`.
 
 ## Fase 1 · Construcción (mayo – junio 2026)
@@ -12,7 +12,7 @@ Los logs se enlazan desde `evidence/`.
 | mayo – junio | BIOS ajustada, VM Bazzite estable durante ~2 meses | A | [Etapa 2](etapas/etapa-02-vm-bazzite-y-passthrough-gpu.md) |
 | mayo – junio | VM TrueNAS (ID 101), consola serie, pool `HomePool`, shares NFS/SMB | A | Incidentes: [INC-01](incidentes/INC-01-truenas-consola-y-serial-duplicado.md), [INC-02](incidentes/INC-02-nfs-permisos-y-montajes.md) |
 | junio | Audiobookshelf (CT 110) en LXC | A | [INC-03](incidentes/INC-03-audiobookshelf-instalacion.md) |
-| 2026-06-20 | El dataset `HomePool/Nextcloud` ya existe | I | Marca de tiempo del directorio en las capturas de la VM de Nextcloud |
+| 2026-06-20 | El dataset `HomePool/Nextcloud` ya existe | I | Marca de tiempo del directorio en la VM de Nextcloud |
 
 ## Fase 2 · La crisis de la GPU (julio 2026)
 

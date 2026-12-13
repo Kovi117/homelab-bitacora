@@ -36,6 +36,5 @@ Durante una conversación sobre «usar el disco Barracuda como storage» se lleg
 - [ZFS: stripe, mirror y recordsize](../notas-tecnicas.md#zfs-conceptos-usados)
 - [Passthrough de disco y números de serie](../notas-tecnicas.md#passthrough-de-disco-y-serial)
 
-## Capturas
 - 
 - 

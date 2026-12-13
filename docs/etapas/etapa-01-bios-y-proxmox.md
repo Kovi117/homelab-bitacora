@@ -27,6 +27,5 @@ Dejar el hardware listo para virtualizar y para el passthrough de la GPU, e inst
 - **IOMMU y grupos:** el IOMMU permite asignar un dispositivo PCI a una VM con aislamiento de memoria. Un dispositivo solo se puede pasar con seguridad si su grupo IOMMU no contiene otros dispositivos que el host necesite. Ver [notas técnicas](../notas-tecnicas.md#iommu-y-vfio).
 - **Initial Display Output en IGD:** la placa arranca mostrando en la iGPU, así la RTX queda libre para la VM.
 
-## Capturas
 - , 
 - 

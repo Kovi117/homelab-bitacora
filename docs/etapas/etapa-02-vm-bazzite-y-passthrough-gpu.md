@@ -27,7 +27,6 @@ Funcionó de forma estable durante **unos dos meses**, incluidos juegos pesados.
 - **Por qué ballooning con passthrough:** con una GPU asignada, la memoria de la VM se fija en el host. El ballooning de Proxmox muestra la RAM variable pero no libera memoria real. Ver [notas técnicas](../notas-tecnicas.md#ballooning-y-passthrough).
 - **Display `none`:** con `x-vga=1` la RTX actúa como pantalla primaria de la VM, por eso el monitor físico va a su puerto DisplayPort.
 
-## Capturas
 - 
 - 
 - 

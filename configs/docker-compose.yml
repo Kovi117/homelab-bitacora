@@ -1,0 +1,47 @@
+# ~/ai-stack/docker-compose.yml  (VM vm-ia)
+services:
+  open-webui:
+    image: ghcr.io/open-webui/open-webui:main
+    container_name: open-webui
+    restart: unless-stopped
+    environment:
+      - OLLAMA_BASE_URL=http://172.19.0.1:11434   # gateway fijo de la red del stack
+      - WEBUI_AUTH=true
+      - ENABLE_SIGNUP=false
+    volumes:
+      - open-webui:/app/backend/data
+    expose:
+      - "8080"                                    # sin puertos publicados
+    networks:
+      - frontend
+
+  caddy:
+    image: caddy:2
+    container_name: caddy
+    restart: unless-stopped
+    ports:
+      - "10.0.0.12:80:80"                     # publicado solo en la IP de la VM
+      - "10.0.0.12:443:443"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on:
+      - open-webui
+    networks:
+      - frontend
+
+networks:
+  frontend:
+    driver: bridge
+    ipam:
+      config:
+        - subnet: 172.19.0.0/16
+          gateway: 172.19.0.1
+    driver_opts:
+      com.docker.network.bridge.name: br-aistack
+
+volumes:
+  open-webui:
+  caddy_data:
+  caddy_config:

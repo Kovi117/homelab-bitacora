@@ -1,0 +1,3 @@
+# /etc/fstab del host Proxmox (IPs privadas del laboratorio)
+10.0.0.11:/mnt/HomePool/Nextcloud   /mnt/homepool/nextcloud   nfs  vers=3,noatime,bg,defaults  0 0
+# 'bg': el arranque no se bloquea si TrueNAS aún no está disponible.

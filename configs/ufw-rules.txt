@@ -1,0 +1,12 @@
+# VM vm-ia — estado esperado de UFW
+sudo apt install -y ufw
+sudo ufw default deny incoming
+sudo ufw default allow outgoing
+sudo ufw allow OpenSSH
+sudo ufw allow in on br-aistack from 172.19.0.0/16 to any port 11434 proto tcp
+sudo ufw enable
+
+# Resultado de 'ufw status verbose' (27-oct-2026, antes de restringir el origen):
+#   22/tcp (OpenSSH)         ALLOW IN  Anywhere
+#   11434/tcp on br-aistack  ALLOW IN  Anywhere
+# NOTA: UFW no filtra los puertos que publica Docker; por eso Caddy se publica sobre la IP de la VM.

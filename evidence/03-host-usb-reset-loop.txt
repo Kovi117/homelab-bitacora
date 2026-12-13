@@ -1,0 +1,25 @@
+# Journal del HOST: el dongle USB atascado en un loop de reset
+# Total de líneas 'usb 1-3: reset full-speed USB device number 3': 776
+# Primera: Jul 17 19:46:08   Última: Jul 18 15:19:17
+# Errores 'libusb_release_interface -99' en el mismo journal: 2151
+
+## Muestra del loop (primeras 12)
+Jul 17 19:46:08 pve kernel: usb 1-3: reset full-speed USB device number 3 using xhci_hcd
+Jul 17 19:46:11 pve kernel: usb 1-3: reset full-speed USB device number 3 using xhci_hcd
+Jul 17 19:46:11 pve kernel: usb 1-3: reset full-speed USB device number 3 using xhci_hcd
+Jul 17 19:46:12 pve kernel: usb 1-3: reset full-speed USB device number 3 using xhci_hcd
+Jul 17 19:46:13 pve kernel: usb 1-3: reset full-speed USB device number 3 using xhci_hcd
+Jul 17 19:46:14 pve kernel: usb 1-3: reset full-speed USB device number 3 using xhci_hcd
+Jul 17 19:46:15 pve kernel: usb 1-3: reset full-speed USB device number 3 using xhci_hcd
+Jul 17 19:46:15 pve kernel: usb 1-3: reset full-speed USB device number 3 using xhci_hcd
+Jul 17 19:46:16 pve kernel: usb 1-3: reset full-speed USB device number 3 using xhci_hcd
+Jul 17 19:46:17 pve kernel: usb 1-3: reset full-speed USB device number 3 using xhci_hcd
+Jul 17 19:46:18 pve kernel: usb 1-3: reset full-speed USB device number 3 using xhci_hcd
+Jul 17 19:46:19 pve kernel: usb 1-3: reset full-speed USB device number 3 using xhci_hcd
+
+## Muestra libusb
+Jul 16 19:53:54 pve QEMU[2215]: kvm: libusb_release_interface: -99 [OTHER]
+Jul 16 19:53:54 pve QEMU[2215]: kvm: libusb_release_interface: -99 [OTHER]
+Jul 16 19:53:57 pve QEMU[2215]: kvm: libusb_release_interface: -99 [OTHER]
+Jul 16 19:53:57 pve QEMU[2215]: kvm: libusb_release_interface: -99 [OTHER]
+Jul 16 19:53:58 pve QEMU[2215]: kvm: libusb_release_interface: -99 [OTHER]

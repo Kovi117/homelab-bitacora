@@ -1,0 +1,26 @@
+# Journal del HOST: todos los resets de vfio-pci 'completan' sin error (síntoma del reset bug de GeForce)
+
+Jul 16 19:27:21 pve kernel: vfio-pci 0000:01:00.0: resetting
+Jul 16 19:27:21 pve kernel: vfio-pci 0000:01:00.0: reset done
+Jul 16 19:27:23 pve kernel: vfio-pci 0000:01:00.0: resetting
+Jul 16 19:27:23 pve kernel: vfio-pci 0000:01:00.0: reset done
+Jul 16 19:27:23 pve kernel: vfio-pci 0000:01:00.0: resetting
+Jul 16 19:27:23 pve kernel: vfio-pci 0000:01:00.1: resetting
+Jul 16 19:27:24 pve kernel: vfio-pci 0000:01:00.0: reset done
+Jul 16 19:27:24 pve kernel: vfio-pci 0000:01:00.1: reset done
+Jul 16 19:27:24 pve kernel: vfio-pci 0000:01:00.0: resetting
+Jul 16 19:27:24 pve kernel: vfio-pci 0000:01:00.0: reset done
+Jul 16 19:30:28 pve kernel: vfio-pci 0000:01:00.0: resetting
+Jul 16 19:30:28 pve kernel: vfio-pci 0000:01:00.1: resetting
+Jul 16 19:30:29 pve kernel: vfio-pci 0000:01:00.0: reset done
+Jul 16 19:30:29 pve kernel: vfio-pci 0000:01:00.1: reset done
+Jul 16 19:38:05 pve kernel: vfio-pci 0000:01:00.0: resetting
+Jul 16 19:38:05 pve kernel: vfio-pci 0000:01:00.0: reset done
+Jul 16 19:38:08 pve kernel: vfio-pci 0000:01:00.0: resetting
+Jul 16 19:38:08 pve kernel: vfio-pci 0000:01:00.0: reset done
+Jul 16 19:38:08 pve kernel: vfio-pci 0000:01:00.0: resetting
+Jul 16 19:38:08 pve kernel: vfio-pci 0000:01:00.1: resetting
+Jul 16 19:38:09 pve kernel: vfio-pci 0000:01:00.0: reset done
+Jul 16 19:38:09 pve kernel: vfio-pci 0000:01:00.1: reset done
+Jul 16 19:38:09 pve kernel: vfio-pci 0000:01:00.0: resetting
+Jul 16 19:38:09 pve kernel: vfio-pci 0000:01:00.0: reset done

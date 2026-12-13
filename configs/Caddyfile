@@ -1,0 +1,6 @@
+# ~/ai-stack/Caddyfile
+# tls internal: Caddy emite certificados con su propia CA local (provisional; se reemplazará por la CA propia).
+ollama.home.arpa, 10.0.0.12 {
+	tls internal
+	reverse_proxy open-webui:8080
+}

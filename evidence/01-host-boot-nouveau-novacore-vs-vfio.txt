@@ -1,0 +1,32 @@
+# Arranque del HOST (dmesg -w | tee): nouveau y NovaCore intentan tomar la RTX antes que vfio-pci
+# Fuente: freeze.log (5-jul-2026), líneas filtradas. Los segundos son desde el arranque del host.
+
+[    0.428306] pci 0000:01:00.0: vgaarb: setting as boot VGA device
+[    0.428308] pci 0000:01:00.0: vgaarb: bridge control possible
+[    0.428310] pci 0000:01:00.0: vgaarb: VGA device added: decodes=io+mem,owns=none,locks=none
+[    0.428319] pci 0000:08:00.0: vgaarb: bridge control possible
+[    0.428320] pci 0000:08:00.0: vgaarb: VGA device added: decodes=io+mem,owns=none,locks=none
+[    0.428323] vgaarb: loaded
+[    5.307880] nouveau 0000:01:00.0: NVIDIA AD104 (194000a1)
+[    5.308809] nouveau 0000:01:00.0: gsp: Failed to load required firmware for device.
+[    5.308813] nouveau 0000:01:00.0: gsp ctor failed: -2
+[    5.308818] nouveau 0000:01:00.0: probe with driver nouveau failed with error -2
+[    7.030763] NovaCore 0000:01:00.0: NVIDIA (Chipset: AD104, Architecture: Ada, Revision: a.1)
+[    7.137592] NovaCore 0000:01:00.0: Direct firmware load for nvidia/ad104/gsp/gsp-570.144.bin failed with error -2
+[    7.137627] NovaCore 0000:01:00.0: probe with driver NovaCore failed with error -2
+[  276.759531] vfio-pci 0000:01:00.0: vgaarb: deactivate vga console
+[  276.759535] vfio-pci 0000:01:00.0: vgaarb: VGA decodes changed: olddecodes=io+mem,decodes=io+mem:owns=none
+[  276.760553] vfio-pci 0000:01:00.0: vgaarb: VGA decodes changed: olddecodes=io+mem,decodes=io+mem:owns=none
+[  276.760721] vfio-pci 0000:01:00.0: vgaarb: deactivate vga console
+[  276.760725] vfio-pci 0000:01:00.0: vgaarb: VGA decodes changed: olddecodes=io+mem,decodes=io+mem:owns=none
+[  276.804633] vfio-pci 0000:01:00.0: resetting
+[  276.911390] vfio-pci 0000:01:00.0: reset done
+[  279.602059] vfio-pci 0000:01:00.0: resetting
+[  279.703353] vfio-pci 0000:01:00.0: reset done
+[  279.705106] vfio-pci 0000:01:00.1: enabling device (0000 -> 0002)
+[  279.736374] vfio-pci 0000:01:00.0: resetting
+[  279.736420] vfio-pci 0000:01:00.1: resetting
+[  279.991360] vfio-pci 0000:01:00.0: reset done
+[  279.991397] vfio-pci 0000:01:00.1: reset done
+[  279.992061] vfio-pci 0000:01:00.0: resetting
+[  280.095101] vfio-pci 0000:01:00.0: reset done

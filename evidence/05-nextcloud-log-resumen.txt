@@ -1,0 +1,28 @@
+# Resumen del log de Nextcloud (8-ago a 11-oct 2026) — sin usuarios ni IPs
+Entradas: 1017  |  por nivel: {3: 20, 2: 570, 4: 3, 1: 152, 0: 272}
+Versiones vistas: {'': 3, '34.0.2.1': 994, '34.0.4.1': 20}
+
+## Errores (nivel >= 3)
+- 2026-08-08T23:18:52+00:00 | app=PHP | preg_match(): Allocation of JIT memory failed, PCRE JIT will be disabled. This is likely caused by security restrictions. Either grant PHP permission to allocate executable memory, or set pcre.jit=0 at /var/www/nextcloud/lib/base.php#1277
+- 2026-08-08T23:22:17+00:00 | app=PHP | preg_match(): Allocation of JIT memory failed, PCRE JIT will be disabled. This is likely caused by security restrictions. Either grant PHP permission to allocate executable memory, or set pcre.jit=0 at /var/www/nextcloud/lib/base.php#1277
+- 2026-08-08T23:22:17+00:00 | app=PHP | preg_match(): Allocation of JIT memory failed, PCRE JIT will be disabled. This is likely caused by security restrictions. Either grant PHP permission to allocate executable memory, or set pcre.jit=0 at /var/www/nextcloud/lib/base.php#1277
+- 2026-08-08T23:22:17+00:00 | app=PHP | preg_match(): Allocation of JIT memory failed, PCRE JIT will be disabled. This is likely caused by security restrictions. Either grant PHP permission to allocate executable memory, or set pcre.jit=0 at /var/www/nextcloud/lib/base.php#1277
+- 2026-08-08T23:22:17+00:00 | app=PHP | preg_match(): Allocation of JIT memory failed, PCRE JIT will be disabled. This is likely caused by security restrictions. Either grant PHP permission to allocate executable memory, or set pcre.jit=0 at /var/www/nextcloud/lib/base.php#1277
+- 2026-08-08T23:22:17+00:00 | app=PHP | preg_match(): Allocation of JIT memory failed, PCRE JIT will be disabled. This is likely caused by security restrictions. Either grant PHP permission to allocate executable memory, or set pcre.jit=0 at /var/www/nextcloud/lib/base.php#1277
+- 2026-08-08T23:22:21+00:00 | app=core | Request used 120.4 MB of memory. Memory limit: 128M
+- 2026-08-08T23:22:42+00:00 | app=PHP | preg_match(): Allocation of JIT memory failed, PCRE JIT will be disabled. This is likely caused by security restrictions. Either grant PHP permission to allocate executable memory, or set pcre.jit=0 at /var/www/nextcloud/lib/base.php#1277
+- 2026-08-08T23:23:01+00:00 | app=PHP | preg_match(): Allocation of JIT memory failed, PCRE JIT will be disabled. This is likely caused by security restrictions. Either grant PHP permission to allocate executable memory, or set pcre.jit=0 at /var/www/nextcloud/lib/base.php#1277
+- 2026-08-08T23:23:11+00:00 | app=PHP | preg_match(): Allocation of JIT memory failed, PCRE JIT will be disabled. This is likely caused by security restrictions. Either grant PHP permission to allocate executable memory, or set pcre.jit=0 at /var/www/nextcloud/lib/base.php#1277
+- 2026-08-08T23:23:22+00:00 | app=PHP | preg_match(): Allocation of JIT memory failed, PCRE JIT will be disabled. This is likely caused by security restrictions. Either grant PHP permission to allocate executable memory, or set pcre.jit=0 at /var/www/nextcloud/lib/base.php#1277
+- 2026-08-08T23:23:34+00:00 | app=PHP | Allowed memory size of 134217728 bytes exhausted (tried to allocate 292792280 bytes) at /var/www/nextcloud/lib/private/Installer.php#243
+- 2026-08-08T23:24:03+00:00 | app=PHP | Allowed memory size of 134217728 bytes exhausted (tried to allocate 292792280 bytes) at /var/www/nextcloud/lib/private/Installer.php#243
+- 2026-08-08T23:36:44+00:00 | app=files | Backends provided no user object for 
+- 2026-08-08T23:36:44+00:00 | app=files_sharing | Backends provided no user object
+- 2026-08-08T23:53:07+00:00 | app=files_trashbin | Couldn't move Plantillas to the trash bin
+- 2026-08-08T23:53:07+00:00 | app=files_trashbin | trash move failed, removing trash metadata and payload
+- 2026-08-08T23:53:18+00:00 | app=text | "/<usuario-admin>/files/Plantillas" is locked
+- 2026-10-04T21:37:11+00:00 | app=PHP | Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) at /var/www/nextcloud/lib/private/App/AppStore/Fetcher/Fetcher.php#110
+- 2026-10-04T21:37:11+00:00 | app=core | Request used 126 MB of memory. Memory limit: 128M
+- 2026-10-04T21:37:37+00:00 | app=PHP | Allowed memory size of 134217728 bytes exhausted (tried to allocate 4096 bytes) at /var/www/nextcloud/lib/private/App/AppStore/Fetcher/Fetcher.php#110
+- 2026-10-04T21:37:37+00:00 | app=core | Request used 126.1 MB of memory. Memory limit: 128M
+- 2026-10-11T13:30:15+00:00 | app=richdocuments | Could not detect any host
